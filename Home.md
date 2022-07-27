@@ -1,1 +1,6 @@
-Welcome to the ItemsOrdersGenerator wiki!
+Вики по программе ItemsOrdersGenerator.
+* Конфигурация
+  * Загрузка конфигурации
+  * Создание конфигурации
+* Файл товаров
+* Файл заказов
